@@ -1,0 +1,70 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "b4ff90f3-b949-46a3-8660-e5252c8a68cd",
+   "metadata": {},
+   "source": [
+    "### ДЗ  №4\n",
+    "\n",
+    "1. Докажите достаточное условие минимума функции (sem_4_1.ipynb).\n",
+    "2. Определение координат по дополнительным измерениям (sem_4_2.ipynb). Свести к решению СЛАУ.\n",
+    "3. Аналогично взять данные для 2010-2020 и построить прогноз на 2026 (sem_4_2.ipynb).\n",
+    "4. Продифференцируйте функцию $f(x) = \\sum_{i=0}^5 sin(x_i) + x_i^2, \\quad x_i=i$ в pyTorch. (sem_4_3.ipynb)\n",
+    "5. Какое минимально возможное число обусловленности? (sem_4_extra2.ipynb)(Вспомните свойство субмультипликативности норм!)\n",
+    "6. Для спектральной нормы проверить  $\\mathrm{cond}_2 (A) = \\|A\\|_2 \\|A^{-1}\\|_2 = \\frac{\\sigma_{\\max}(A)}{\\sigma_{\\min}(A)}$\n",
+    "7. С помощью необходимого и достаточного\n",
+    "условий найти максимум и минимум функции:\n",
+    "$$\n",
+    "f(x,y) = \\exp(-\\begin{matrix}5 x^{2} - 2 x y - 5 y^{2}\\end{matrix})\\to \\max_{x,y}\n",
+    "$$\n",
+    "9. Найти выражение для частной производной\n",
+    "$$\n",
+    "\\frac{\\partial Err}{\\partial w_4} - ?\n",
+    "$$\n",
+    "10. Задание 1,2 (см. последние слайды лекции) При вычислении соблюдать правила Лекции или https://contest.yandex.ru/tracks/ml/mathematical-foundations/matrix-calculus\n",
+    "11. Найти выражение для частной производной $\\dfrac{\\partial y}{\\partial x_2}$ для графа:\n",
+    "    <center>\n",
+    "<img src=\"ex6.png\" width=\"300\" height=\"100\"> \n",
+    "</center>"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "35f3db87-f230-4008-b338-466bc4437f58",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "78c4e5f9-7c8b-4a47-a36c-a92a7d907965",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.5"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
